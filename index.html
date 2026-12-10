@@ -1,0 +1,1170 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OnOff.Software HRMS — The register behind every payslip</title>
+  <meta name="description" content="Personnel files, attendance, leave, salary slabs and payroll share one record. Explore the OnOff.Software HRMS through a read-only product preview on sample data.">
+  <meta property="og:title" content="OnOff.Software HRMS — The register behind every payslip">
+  <meta property="og:description" content="One record across personnel, attendance, leave, salary and payroll. Built for Indian payroll: PF, ESI, PT and LWF.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/site.css">
+  <link rel="stylesheet" href="css/app.css">
+  <script>document.documentElement.classList.replace("no-js", "js");</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <svg aria-hidden="true" focusable="false" style="position:absolute;width:0;height:0;overflow:hidden">
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M20 20l-3.5-3.5"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11l8-7 8 7"/><path d="M6 10v10h12V10"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3.5 19c.5-3 2.7-5 5.5-5s5 2 5.5 5"/><path d="M16 5.5a3 3 0 0 1 0 5.5"/><path d="M17 14c2.2.4 3.6 2.2 4 5"/></symbol>
+    <symbol id="i-sitemap" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="4" rx="1"/><rect x="3" y="17" width="6" height="4" rx="1"/><rect x="15" y="17" width="6" height="4" rx="1"/><path d="M12 7v4M6 17v-4h12v4"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-wallet" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18"/><circle cx="16.5" cy="14.5" r="1"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4"/><path d="M10 12h5M10 16h5"/></symbol>
+    <symbol id="i-calculator" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8"/><path d="M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15h.01M8 18h.01M12 18h.01M16 18h.01"/></symbol>
+    <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="12" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/><path d="M3 12h18"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 6h7l2 2h9v11H3z"/></symbol>
+    <symbol id="i-door" viewBox="0 0 24 24"><path d="M5 3h11v18H5z"/><path d="M9 12h.01"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+    <symbol id="i-settings" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 3v2M12 19v2M4.2 7.5l1.7 1M18.1 15.5l1.7 1M4.2 16.5l1.7-1M18.1 8.5l1.7-1"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="6" height="6"/><rect x="14" y="4" width="6" height="6"/><rect x="4" y="14" width="6" height="6"/><rect x="14" y="14" width="6" height="6"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5c2-1 5-1 8 0v15c-3-1-6-1-8 0z"/><path d="M12 5c3-1 6-1 8 0v15c-2-1-5-1-8 0"/><path d="M12 5v15"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M5 21h14"/></symbol>
+    <symbol id="i-printer" viewBox="0 0 24 24"><path d="M7 8V3h10v5"/><rect x="4" y="8" width="16" height="9" rx="2"/><path d="M7 14h10v7H7z"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7h.01"/></symbol>
+    <symbol id="i-more" viewBox="0 0 24 24"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></symbol>
+  </svg>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="#top" aria-label="OnOff.Software, back to top">OnOff<span class="wordmark-dot">.</span>Software</a>
+      <nav class="site-nav" aria-label="Site">
+        <a href="#product">Product</a>
+        <a href="#modules">Modules</a>
+        <a href="#preview">Preview</a>
+        <a class="btn btn-primary btn-sm" href="#preview" data-demo-jump="dashboard">Open the demo</a>
+      </nav>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">
+        <svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>
+        <span>Menu</span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <nav class="wrap" aria-label="Site, mobile">
+        <a href="#product">Product</a>
+        <a href="#modules">Modules</a>
+        <a href="#preview">Preview</a>
+        <a class="btn btn-primary btn-sm" href="#preview" data-demo-jump="dashboard">Open the demo</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="hero-kicker" data-reveal>Human resource management for Indian establishments</p>
+          <h1 data-reveal>The register behind every payslip.</h1>
+          <p class="lede" data-reveal>Personnel files, attendance, leave, salary slabs and payroll share one record, so the punch, the payslip and the PF return agree.</p>
+          <div class="hero-actions" data-reveal>
+            <a class="btn btn-primary" href="#preview" data-demo-jump="dashboard">Open the product preview</a>
+            <a class="btn btn-secondary" href="#modules">See the modules</a>
+          </div>
+          <p class="hero-note" data-reveal>A read-only preview on sample data from a fictional establishment.<br>Built for Indian payroll: PF, ESI, PT and LWF.</p>
+        </div>
+
+        <div class="hero-art" aria-hidden="true" data-reveal>
+          <div class="register-sheet">
+            <div class="rs-head">
+              <span>Kovai Textiles Pvt Ltd</span>
+              <span>MET-01</span>
+            </div>
+            <div class="rs-day">
+              <div class="rs-date">
+                <span>Thursday</span>
+                <strong>10</strong>
+                <span>December 2026</span>
+              </div>
+              <div class="rs-body">
+                <div class="rs-title-row">
+                  <p class="rs-title">The day on the rolls</p>
+                  <p class="rs-count"><strong>200</strong><span>active employees</span></p>
+                </div>
+                <div class="rs-rule" role="presentation">
+                  <span class="rs-seg rs-seg-present" style="flex:186"></span>
+                  <span class="rs-seg rs-seg-leave" style="flex:6"></span>
+                  <span class="rs-seg rs-seg-unmarked" style="flex:8"></span>
+                </div>
+                <div class="rs-legend">
+                  <span><i class="swatch swatch-present"></i>Present <b>186</b></span>
+                  <span><i class="swatch swatch-leave"></i>On leave <b>6</b></span>
+                  <span><i class="swatch swatch-unmarked"></i>Not marked <b>8</b></span>
+                </div>
+              </div>
+            </div>
+            <div class="rs-foot">7 joined this month, 3 left, 3.6 years average tenure</div>
+          </div>
+          <div class="hero-payslip">
+            <p class="hp-title">Payslip, November 2026</p>
+            <div class="hp-row"><span>Basic</span><span>₹45,000</span></div>
+            <div class="hp-row"><span>House rent allowance</span><span>₹18,000</span></div>
+            <div class="hp-row"><span>Dearness allowance</span><span>₹4,500</span></div>
+            <div class="hp-net"><span>Net pay</span><strong>₹66,852</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="proof" aria-label="The preview at a glance">
+      <div class="wrap proof-grid">
+        <div class="proof-cell" data-reveal><strong data-count="200">200</strong><span>active employees</span></div>
+        <div class="proof-cell" data-reveal><strong data-count="186">186</strong><span>present today</span></div>
+        <div class="proof-cell" data-reveal><strong data-count="4">4</strong><span>leave decisions waiting</span></div>
+        <div class="proof-cell" data-reveal><strong data-count="17">17</strong><span>master registers</span></div>
+      </div>
+    </section>
+
+    <section class="narrative" id="product">
+      <div class="wrap narrative-grid">
+        <div class="narrative-head">
+          <h2 data-reveal>One record, not seven spreadsheets.</h2>
+          <p class="lede" data-reveal>A person joins once. The same file then carries their shift, their punches, their leave, their salary and their tax. Nothing is re-keyed, so nothing drifts.</p>
+        </div>
+        <ol class="narrative-steps">
+          <li data-reveal><span class="step-no">01</span><h3>Join</h3><p>The joining file starts the record: identity, employment, statutory numbers and documents, with an approval trail behind every change.</p></li>
+          <li data-reveal><span class="step-no">02</span><h3>Attend</h3><p>Punches become a monthly register. Corrections are requested, approved and kept beside the original mark instead of overwriting it.</p></li>
+          <li data-reveal><span class="step-no">03</span><h3>Pay</h3><p>Salary slabs, revisions and attendance meet in a payroll run that moves through draft, processed, approved, locked, paid and closed in order.</p></li>
+          <li data-reveal><span class="step-no">04</span><h3>Comply</h3><p>PF, ESI, PT, LWF, Form 138 and the bank file come out of the same run, with a filing calendar tracking what is due.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="modules" id="modules">
+      <div class="wrap">
+        <header class="section-head">
+          <h2 data-reveal>Seven parts, one register.</h2>
+          <p class="lede" data-reveal>The product covers the working life of a person, from the candidate file to the full-and-final settlement. Open any group in the preview.</p>
+        </header>
+
+        <div class="module-ledger">
+          <article class="module-row" data-reveal>
+            <div class="module-name"><h3>Core HR</h3><p>One file per person, from the first day to the last.</p></div>
+            <div class="module-body">
+              <p>Employee register and file, org chart and reporting chain, document vault with expiry, exits and clearance, approvals, and seventeen master registers.</p>
+              <button class="link-btn" type="button" data-demo-jump="employees">Open the employee register</button>
+            </div>
+          </article>
+          <article class="module-row" data-reveal>
+            <div class="module-name"><h3>Time and attendance</h3><p>The month, marked day by day.</p></div>
+            <div class="module-body">
+              <p>Process attendance from punches, read the timesheet, summary and rows, add a missed punch, request a regularization, and allocate shifts across a period.</p>
+              <button class="link-btn" type="button" data-demo-jump="attendance">Open attendance</button>
+            </div>
+          </article>
+          <article class="module-row" data-reveal>
+            <div class="module-name"><h3>Leave</h3><p>The leave year, without the spreadsheet.</p></div>
+            <div class="module-body">
+              <p>Requests and decisions, leave register and calendar, allocations and balances with a per-person ledger, on duty and comp off, leave types and holidays.</p>
+              <button class="link-btn" type="button" data-demo-jump="leave">Open leave</button>
+            </div>
+          </article>
+          <article class="module-row" data-reveal>
+            <div class="module-name"><h3>Pay and compliance</h3><p>A pay run you can follow and audit.</p></div>
+            <div class="module-body">
+              <p>Salary types, actions and slabs, payroll runs, payslips, full and final, tax declarations, seven reports, statutory files and establishments.</p>
+              <button class="link-btn" type="button" data-demo-jump="payroll">Open payroll</button>
+            </div>
+          </article>
+          <article class="module-row" data-reveal>
+            <div class="module-name"><h3>Hiring</h3><p>From candidate to colleague.</p></div>
+            <div class="module-body">
+              <p>Candidate register and file, experience and relations, interview rounds and scheduled interviews, final selection, then a hand-off into the same employee masters.</p>
+              <button class="link-btn" type="button" data-demo-jump="candidates">Open candidates</button>
+            </div>
+          </article>
+          <article class="module-row" data-reveal>
+            <div class="module-name"><h3>Self-service</h3><p>The same record, from the employee's side.</p></div>
+            <div class="module-body">
+              <p>My profile, payslips, leave and attendance; my tax, reporting line and team; team attendance and a manager approval queue.</p>
+              <button class="link-btn" type="button" data-demo-jump="payslip">Open a payslip</button>
+            </div>
+          </article>
+          <article class="module-row" data-reveal>
+            <div class="module-name"><h3>Platform</h3><p>The rules underneath.</p></div>
+            <div class="module-body">
+              <p>Users, roles and permissions, audit log with before-and-after values, tenants, custom fields, theme and layout, articles, knowledgebase and a file manager.</p>
+              <button class="link-btn" type="button" data-demo-jump="dashboard">Open the dashboard</button>
+            </div>
+          </article>
+        </div>
+
+        <details class="screen-index" data-reveal>
+          <summary>The complete screen index</summary>
+          <div class="index-scroll">
+            <table class="index-table">
+              <caption class="visually-hidden">Every screen in the product, grouped by module</caption>
+              <thead><tr><th scope="col">Group</th><th scope="col">Screens</th></tr></thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Core HR</th>
+                  <td>
+                    <button type="button" data-demo-jump="employees">Employee register</button>,
+                    <button type="button" data-demo-jump="employee">Employee file</button>,
+                    <button type="button" data-demo-jump="org">Org chart</button>,
+                    Document vault, Exits and clearance, Approvals, Company, Agency, Agent, Branch, Category, Contractor, Department, Designation, Employment type, Grade, Group, Location, Lookup, Shift, Sub department, Team, Unit
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">Time and attendance</th>
+                  <td>
+                    <button type="button" data-demo-jump="attendance">Attendance overview</button>,
+                    Process attendance, View attendance, Check in and out, Regularization, Shift allocation, Shift master
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">Leave</th>
+                  <td>
+                    <button type="button" data-demo-jump="leave">Leave overview</button>,
+                    Leave requests, Leave register, Leave calendar, Leave allocation, Leave balances, On duty and comp off, Leave types, Holidays
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">Pay and compliance</th>
+                  <td>
+                    <button type="button" data-demo-jump="salary">Salary overview</button>,
+                    Salary actions, Salary types, Slabs,
+                    <button type="button" data-demo-jump="payroll">Payroll runs</button>,
+                    <button type="button" data-demo-jump="payslip">Payslip</button>,
+                    Tax declarations, Payroll reports, Compliance calendar, Full and final, Establishments
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">Hiring</th>
+                  <td>Candidate register, Candidate file, Interview rounds, Scheduled interviews, Final decision</td>
+                </tr>
+                <tr>
+                  <th scope="row">Self-service</th>
+                  <td>My profile, My payslips, My leave, My attendance, My tax, My reporting, My team, Team attendance, Team approvals</td>
+                </tr>
+                <tr>
+                  <th scope="row">Platform</th>
+                  <td>Users, Roles, Permissions, Audit log, Tenants, Custom fields, Theme and layout, Articles manager, Knowledgebase, File manager</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section class="deep-dive" id="people">
+      <div class="wrap dd-grid">
+        <div class="dd-copy">
+          <h2 data-reveal>The person is the record.</h2>
+          <p class="lede" data-reveal>Open a file and the employment, personal, statutory, shift, family, education, experience, language, nominee and document records sit on one page. The reporting chain and the org chart are built from the same manager field.</p>
+          <ul class="feature-list" data-reveal>
+            <li>Employee register with a saved query filter on every column</li>
+            <li>Employee file with profile, reporting, attendance, salary, payslips and leave</li>
+            <li>Org chart and upward reporting chain</li>
+            <li>Document vault with expiry and verification</li>
+            <li>Exits and clearance checklists</li>
+            <li>Approvals with an ordered approval chain</li>
+          </ul>
+          <button class="btn btn-secondary" type="button" data-demo-jump="employee">Open an employee file</button>
+        </div>
+        <div class="dd-art" aria-hidden="true" data-reveal>
+          <div class="mini-file">
+            <div class="mf-head">
+              <span class="mf-monogram">AK</span>
+              <div>
+                <strong>Arun Kumar Murugesan</strong>
+                <span>IRD26-0001 · General Manager, Production</span>
+              </div>
+            </div>
+            <div class="mf-facts">
+              <div><span>Department</span><b>Production</b></div>
+              <div><span>Joined</span><b>12 Mar 2018</b></div>
+              <div><span>Employment</span><b>Permanent</b></div>
+              <div><span>Shift</span><b>09:00–18:00</b></div>
+              <div><span>Provident fund</span><b>KN/CBE/0000001</b></div>
+              <div><span>Reports</span><b>7 people</b></div>
+            </div>
+            <div class="mf-docs">
+              <span>Appointment letter</span><span>ID proof</span><span>PF nomination</span>
+            </div>
+          </div>
+          <div class="mini-org">
+            <span class="mo-node mo-root">A</span>
+            <div class="mo-row">
+              <span class="mo-node">P</span><span class="mo-node">V</span><span class="mo-node">K</span><span class="mo-node">S</span>
+            </div>
+            <p>7 direct reports</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="deep-dive dd-reverse" id="time">
+      <div class="wrap dd-grid">
+        <div class="dd-copy">
+          <h2 data-reveal>The month is marked in the register.</h2>
+          <p class="lede" data-reveal>Punches land as check-in and check-out rows. Processing turns them into a timesheet, and every correction keeps its reason and approver. Leave, holidays, weekly offs and shifts are read from the same calendar.</p>
+          <ul class="feature-list" data-reveal>
+            <li>Attendance overview with a week strip and a three-step run order</li>
+            <li>Process attendance from device and manual punches</li>
+            <li>Timesheet, summary and row views of the register</li>
+            <li>Regularization requests with pending, approved and rejected states</li>
+            <li>Shift allocation across a period, single or bulk</li>
+            <li>Leave requests, balances and holiday-aware processing</li>
+          </ul>
+          <button class="btn btn-secondary" type="button" data-demo-jump="attendance">Open attendance</button>
+        </div>
+        <div class="dd-art" aria-hidden="true" data-reveal>
+          <div class="mini-week">
+            <div class="mw-head"><span>This week</span><span>7–13 December 2026</span></div>
+            <div class="mw-days">
+              <div><span>Mon</span><b>7</b></div>
+              <div><span>Tue</span><b>8</b></div>
+              <div><span>Wed</span><b>9</b></div>
+              <div class="is-today"><span>Thu</span><b>10</b></div>
+              <div><span>Fri</span><b>11</b></div>
+              <div><span>Sat</span><b>12</b></div>
+              <div class="is-off"><span>Sun</span><b>13</b></div>
+            </div>
+          </div>
+          <div class="mini-timesheet">
+            <div class="mt-row mt-head"><span></span><span>F</span><span>S</span><span>M</span><span>T</span><span>W</span><span>T</span></div>
+            <div class="mt-row"><span class="mt-name">Arun</span><i class="mk mk-x">X</i><i class="mk mk-x">X</i><i class="mk mk-x">X</i><i class="mk mk-x">X</i><i class="mk mk-x">X</i><i class="mk mk-x">X</i></div>
+            <div class="mt-row"><span class="mt-name">Priya</span><i class="mk mk-x">X</i><i class="mk mk-x">X</i><i class="mk mk-x">X</i><i class="mk mk-x">X</i><i class="mk mk-x">X</i><i class="mk mk-x">X</i></div>
+            <div class="mt-row"><span class="mt-name">Vignesh</span><i class="mk mk-x">X</i><i class="mk mk-x">X</i><i class="mk mk-a">A</i><i class="mk mk-x">X</i><i class="mk mk-x">X</i><i class="mk mk-x">X</i></div>
+            <div class="mt-row"><span class="mt-name">Suresh</span><i class="mk mk-x">X</i><i class="mk mk-x">X</i><i class="mk mk-x">X</i><i class="mk mk-x">X</i><i class="mk mk-x">X</i><i class="mk mk-e">–</i></div>
+          </div>
+          <div class="mini-leave-year">
+            <div class="mly-head"><b>2026</b><span>138 days away</span></div>
+            <div class="mly-months">
+              <span>J</span><span>F</span><span>M</span><span>A</span><span>M</span><span>J</span><span>J</span><span>A</span><span>S</span><span>O</span><span>N</span><span class="is-current">D</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="deep-dive" id="pay">
+      <div class="wrap dd-grid">
+        <div class="dd-copy">
+          <h2 data-reveal>The payslip is the end of a chain.</h2>
+          <p class="lede" data-reveal>A slab names what pay is made of. A revision applies it. A payroll run reads salary and attendance together, then moves through its states without skipping a step.</p>
+          <ul class="feature-list" data-reveal>
+            <li>Salary types, actions and periodic slabs</li>
+            <li>Payroll runs from draft to paid and closed</li>
+            <li>Payslips with three printable layouts</li>
+            <li>Statutory files: PF ECR, ESI, PT, LWF, Form 138 and bank file</li>
+            <li>Tax declarations, seven reports and a compliance calendar</li>
+            <li>Full-and-final settlement with an approval gate</li>
+          </ul>
+          <button class="btn btn-secondary" type="button" data-demo-jump="payroll">Open payroll</button>
+        </div>
+        <div class="dd-art" aria-hidden="true" data-reveal>
+          <div class="mini-payslip">
+            <div class="mp-head"><strong>Payslip</strong><span>November 2026</span></div>
+            <div class="mp-row"><span>Basic</span><b>₹45,000</b></div>
+            <div class="mp-row"><span>House rent allowance</span><b>₹18,000</b></div>
+            <div class="mp-row"><span>Dearness allowance</span><b>₹4,500</b></div>
+            <div class="mp-row"><span>Provident fund</span><b>−₹5,940</b></div>
+            <div class="mp-net"><span>Net pay</span><b>₹66,852</b></div>
+          </div>
+          <div class="mini-lifecycle">
+            <span>Draft</span><span>Processed</span><span>Approved</span><span class="is-current">Locked</span><span>Paid</span><span>Closed</span>
+          </div>
+          <div class="mini-chips">
+            <span>PF ECR</span><span>ESI return</span><span>PT return</span><span>Form 138</span><span>Bank file</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="compliance" id="compliance">
+      <div class="wrap compliance-grid">
+        <div class="compliance-copy">
+          <h2 data-reveal>PF, ESI, PT and LWF are not an afterthought.</h2>
+          <p class="cover-lede" data-reveal>Establishments carry their own statutory identity. Payroll produces the returns, and the compliance calendar keeps the due dates in view.</p>
+        </div>
+        <dl class="statutory-list" data-reveal>
+          <div><dt>PF ECR</dt><dd>Monthly electronic challan-cum-return from the run.</dd></div>
+          <div><dt>ESI return</dt><dd>Contribution data for covered employees.</dd></div>
+          <div><dt>Professional tax</dt><dd>State slabs applied per establishment.</dd></div>
+          <div><dt>LWF</dt><dd>Labour welfare fund entries where the state applies.</dd></div>
+          <div><dt>Form 138</dt><dd>Quarterly return, prepared from the same records.</dd></div>
+          <div><dt>Bank file</dt><dd>Validated credit file for the net pay of the run.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="preview-section" id="preview">
+      <div class="wrap preview-head">
+        <h2 data-reveal>Kovai Textiles Pvt Ltd. 200 people. One clean month.</h2>
+        <p class="lede" data-reveal>A read-only preview of the November close, running on sample data. Ten flagship screens are built; every other module opens a description of what the full product covers.</p>
+        <div class="preview-chips" aria-label="Preview screens" data-reveal>
+          <button type="button" class="chip-btn is-active" data-demo-jump="dashboard" aria-pressed="true">Dashboard</button>
+          <button type="button" class="chip-btn" data-demo-jump="employees" aria-pressed="false">Employees</button>
+          <button type="button" class="chip-btn" data-demo-jump="employee" aria-pressed="false">Employee file</button>
+          <button type="button" class="chip-btn" data-demo-jump="org" aria-pressed="false">Org chart</button>
+          <button type="button" class="chip-btn" data-demo-jump="leave" aria-pressed="false">Leave</button>
+          <button type="button" class="chip-btn" data-demo-jump="attendance" aria-pressed="false">Attendance</button>
+          <button type="button" class="chip-btn" data-demo-jump="salary" aria-pressed="false">Salary</button>
+          <button type="button" class="chip-btn" data-demo-jump="payroll" aria-pressed="false">Payroll</button>
+          <button type="button" class="chip-btn" data-demo-jump="payslip" aria-pressed="false">Payslip</button>
+          <button type="button" class="chip-btn" data-demo-jump="candidates" aria-pressed="false">Candidates</button>
+        </div>
+      </div>
+
+      <div class="appdemo" data-demo>
+        <div class="appdemo-toolbar">
+          <button class="appdemo-menu" type="button" aria-expanded="true" aria-controls="demo-nav" aria-label="Collapse side navigation">
+            <svg class="icon icon--sm" aria-hidden="true"><use href="#i-menu"/></svg>
+          </button>
+          <span class="appdemo-wordmark">OnOff<span>.</span>Software <small>HRMS</small></span>
+          <nav class="appdemo-breadcrumb" aria-label="Breadcrumb">
+            <span>HRMS</span><span class="crumb-sep" aria-hidden="true">/</span><span id="crumb-module">Home</span><span class="crumb-sep" aria-hidden="true">/</span><span id="crumb-screen">Dashboard</span>
+          </nav>
+          <div class="appdemo-search-wrap">
+            <div class="appdemo-search" role="search">
+              <svg class="icon icon--sm" aria-hidden="true"><use href="#i-search"/></svg>
+              <input id="menu-search" type="search" placeholder="Search menu..." autocomplete="off" role="combobox" aria-expanded="false" aria-controls="menu-results" aria-autocomplete="list" aria-label="Search menu">
+            </div>
+            <ul id="menu-results" class="appdemo-search-results" role="listbox" aria-label="Menu results" hidden></ul>
+          </div>
+          <span class="appdemo-user" title="Signed in as HR Admin" aria-label="Signed in as HR Admin">HR</span>
+        </div>
+
+        <div class="appdemo-body">
+          <nav class="appdemo-rail" id="demo-rail" aria-label="Product modules"></nav>
+          <nav class="appdemo-nav" id="demo-nav" aria-label="Screens"></nav>
+
+          <div class="appdemo-outlet" id="demo-outlet" tabindex="-1">
+            <noscript><p class="preview-noscript">The interactive preview needs JavaScript. The sections above describe the full product.</p></noscript>
+
+            <!-- Dashboard -->
+            <section class="app-screen" data-screen="dashboard" aria-labelledby="screen-dashboard-title">
+              <div class="app-page">
+                <header class="app-masthead">
+                  <div>
+                    <h2 id="screen-dashboard-title" tabindex="-1">Dashboard</h2>
+                    <p>The day's attendance, decisions and workforce movement in one place.</p>
+                  </div>
+                  <div class="app-actions">
+                    <button class="app-btn app-btn-outline" type="button" data-toast="Refresh reads the day again once the punches are processed.">
+                      <svg class="icon icon--sm" aria-hidden="true"><use href="#i-refresh"/></svg>Refresh
+                    </button>
+                    <button class="app-btn app-btn-flat" type="button" data-demo-jump="employees">
+                      <svg class="icon icon--sm" aria-hidden="true"><use href="#i-users"/></svg>Employees
+                    </button>
+                  </div>
+                </header>
+
+                <section class="day-band" aria-label="The day on the rolls">
+                  <div class="day-band-date">
+                    <span class="day-weekday">Thursday</span>
+                    <strong class="day-number">10</strong>
+                    <span class="day-month">December 2026</span>
+                  </div>
+                  <div class="day-band-main">
+                    <div class="day-band-head">
+                      <div>
+                        <h3>The day on the rolls</h3>
+                        <p>Read at 9:42 AM from today's punches and approvals.</p>
+                      </div>
+                      <p class="day-count"><strong>200</strong><span>active employees</span></p>
+                    </div>
+                    <div class="composition" id="dash-composition" role="img" aria-label="186 present, 6 on leave and 8 not marked out of 200 employees"></div>
+                    <div class="day-legend" id="dash-legend"></div>
+                    <p class="day-foot" id="dash-foot"></p>
+                  </div>
+                </section>
+
+                <div class="attention-strip" id="dash-attention" aria-label="Decisions waiting"></div>
+
+                <div class="app-grid">
+                  <section class="app-panel span-6">
+                    <header class="panel-head"><h3>Where the workforce sits</h3><p>Active employees by department.</p></header>
+                    <div class="bar-list" id="dash-departments"></div>
+                    <p class="panel-foot">Largest first. Counts include probation and fixed-term employees.</p>
+                  </section>
+                  <section class="app-panel span-3">
+                    <header class="panel-head"><h3>Contract mix</h3><p>Employment type on the register.</p></header>
+                    <div id="dash-contract"></div>
+                  </section>
+                  <section class="app-panel span-3">
+                    <header class="panel-head"><h3>Gender split</h3><p>As recorded in the employee file.</p></header>
+                    <div id="dash-gender"></div>
+                  </section>
+                  <section class="app-panel span-7">
+                    <header class="panel-head"><h3>Attendance, last seven days</h3><p>People with a present mark, by day.</p></header>
+                    <div class="week-bars" id="dash-week"></div>
+                    <p class="panel-foot">Today is incomplete until the day's punches are processed.</p>
+                  </section>
+                  <section class="app-panel span-5">
+                    <header class="panel-head"><h3>Latest payroll</h3><p>The last completed run.</p></header>
+                    <div id="dash-payroll"></div>
+                  </section>
+                  <section class="app-panel span-7">
+                    <header class="panel-head"><h3>Leave requests to decide</h3><button class="link-btn" type="button" data-demo-jump="leave">All leave requests</button></header>
+                    <div class="table-scroll">
+                      <table class="app-table panel-table">
+                        <caption class="visually-hidden">Leave requests awaiting a decision</caption>
+                        <thead><tr><th scope="col">Employee</th><th scope="col">Type</th><th scope="col">Dates</th><th scope="col" class="num">Days</th></tr></thead>
+                        <tbody id="dash-leave"></tbody>
+                      </table>
+                    </div>
+                  </section>
+                  <section class="app-panel span-5">
+                    <header class="panel-head"><h3>People movement</h3><p>This month's joiners and exits.</p></header>
+                    <div id="dash-movement"></div>
+                  </section>
+                  <section class="app-panel span-7">
+                    <header class="panel-head"><h3>Headcount movement, six months</h3><p>Joined and left, month by month.</p></header>
+                    <div class="month-bars" id="dash-headcount"></div>
+                    <p class="panel-foot" id="dash-headcount-foot"></p>
+                  </section>
+                  <section class="app-panel span-5">
+                    <header class="panel-head"><h3>Work anniversaries</h3><p>Milestones this month.</p></header>
+                    <div id="dash-anniversaries"></div>
+                  </section>
+                  <section class="app-panel span-12">
+                    <div class="split-2">
+                      <div class="split-col">
+                        <header class="panel-head"><h3>Upcoming holidays</h3><button class="link-btn" type="button" data-demo-jump="leave">Holidays</button></header>
+                        <div id="dash-holidays"></div>
+                      </div>
+                      <div class="split-col">
+                        <header class="panel-head"><h3>Statutory filings due</h3><button class="link-btn" type="button" data-gate="compliance">Compliance calendar</button></header>
+                        <div id="dash-filings"></div>
+                      </div>
+                    </div>
+                  </section>
+                </div>
+              </div>
+            </section>
+
+            <!-- Employees -->
+            <section class="app-screen" data-screen="employees" hidden aria-labelledby="screen-employees-title">
+              <div class="app-page">
+                <header class="app-masthead">
+                  <div>
+                    <h2 id="screen-employees-title" tabindex="-1">Employees</h2>
+                    <p>Find a person, open their file, and keep their record current.</p>
+                  </div>
+                  <div class="app-actions">
+                    <button class="app-btn app-btn-outline" type="button" data-toast="Export writes the filtered register to Excel in the full product.">
+                      <svg class="icon icon--sm" aria-hidden="true"><use href="#i-download"/></svg>Export
+                    </button>
+                    <button class="app-btn app-btn-flat" type="button" data-toast="The full product opens the employee form with all fourteen tabs.">
+                      <svg class="icon icon--sm" aria-hidden="true"><use href="#i-plus"/></svg>Add employee
+                    </button>
+                  </div>
+                </header>
+
+                <p class="record-line"><strong>200</strong><span>active employees today</span></p>
+
+                <div class="app-sheet">
+                  <div class="sheet-toolbar">
+                    <div class="search-field">
+                      <svg class="icon icon--sm" aria-hidden="true"><use href="#i-search"/></svg>
+                      <input id="emp-search" type="search" placeholder="Search by name, employee code or device code" aria-label="Search employees">
+                    </div>
+                    <div class="toolbar-actions">
+                      <button class="app-btn app-btn-quiet" type="button" data-toast="The full register can include exited employees.">Include exited</button>
+                      <button class="app-btn app-btn-quiet" type="button" data-toast="The column chooser exposes grouped People, Organisation, Classification and Placement columns.">Columns</button>
+                      <button class="app-btn app-btn-quiet" type="button" data-toast="Master filters narrow the register by department, designation, category and sixteen other values.">Filters</button>
+                    </div>
+                  </div>
+                  <div class="table-scroll">
+                    <table class="app-table roster-table">
+                      <caption class="visually-hidden">Employees on the register, first page</caption>
+                      <thead><tr><th scope="col">Employee</th><th scope="col">Department</th><th scope="col">Designation</th><th scope="col">Joined</th><th scope="col">Status</th><th scope="col">Action</th></tr></thead>
+                      <tbody id="emp-rows"></tbody>
+                    </table>
+                  </div>
+                  <div class="empty-state" id="emp-empty" hidden>
+                    <svg class="icon icon--lg" aria-hidden="true"><use href="#i-info"/></svg>
+                    <h3>No one in this preview matches</h3>
+                    <p>The full register searches all 200 people. Clear the search to see the sample rows again.</p>
+                    <button class="app-btn app-btn-outline" type="button" id="emp-clear">Clear search</button>
+                  </div>
+                  <footer class="sheet-footer">
+                    <span class="footer-note">Rows per page: 10</span>
+                    <span class="footer-count" id="emp-count">1–10 of 200</span>
+                    <div class="pager" aria-label="Pages">
+                      <button class="pager-btn" type="button" aria-label="Previous page" disabled>‹</button>
+                      <button class="pager-btn is-current" type="button" aria-current="page">1</button>
+                      <button class="pager-btn" type="button" data-toast="This preview shows the first page of the register.">2</button>
+                      <button class="pager-btn" type="button" data-toast="This preview shows the first page of the register.">3</button>
+                      <button class="pager-btn" type="button" aria-label="Next page" data-toast="This preview shows the first page of the register.">›</button>
+                    </div>
+                  </footer>
+                </div>
+              </div>
+            </section>
+
+            <!-- Employee file -->
+            <section class="app-screen" data-screen="employee" hidden aria-labelledby="file-name">
+              <div class="app-page">
+                <header class="file-masthead">
+                  <div class="monogram monogram--lg" id="file-monogram" aria-hidden="true">AM</div>
+                  <div class="file-identity">
+                    <h2 id="file-name" tabindex="-1">Arun Kumar Murugesan</h2>
+                    <p class="file-meta">
+                      <span id="file-code">IRD26-0001</span>
+                      <span class="status-dot is-active" aria-hidden="true"></span>
+                      <span id="file-status">Active</span>
+                      <span class="file-role" id="file-role">General Manager – Production, Production</span>
+                    </p>
+                    <p class="file-tenure" id="file-tenure">On the register for 8 years 8 months since 12 March 2018.</p>
+                  </div>
+                  <div class="app-actions">
+                    <button class="app-btn app-btn-outline" type="button" data-toast="Print opens a print-ready version of the file in the full product.">
+                      <svg class="icon icon--sm" aria-hidden="true"><use href="#i-printer"/></svg>Print
+                    </button>
+                    <button class="app-btn app-btn-flat" type="button" data-toast="The full product opens the fourteen-tab employee editor.">Edit record</button>
+                  </div>
+                </header>
+
+                <nav class="app-tabs" aria-label="Employee file sections">
+                  <button class="app-tab is-active" type="button" data-file-tab="profile" aria-pressed="true">Profile</button>
+                  <button class="app-tab" type="button" data-file-tab="reporting" aria-pressed="false">Reporting</button>
+                  <button class="app-tab" type="button" data-demo-jump="attendance">Attendance</button>
+                  <button class="app-tab" type="button" data-demo-jump="attendance">Team attendance</button>
+                  <button class="app-tab" type="button" data-demo-jump="salary">Salary</button>
+                  <button class="app-tab" type="button" data-demo-jump="payslip">Payslips</button>
+                  <button class="app-tab" type="button" data-demo-jump="leave">Leave</button>
+                </nav>
+
+                <div class="file-layout">
+                  <div class="file-main">
+                    <div id="file-profile" role="region" aria-label="Profile">
+                      <section class="app-panel">
+                        <header class="panel-head"><h3 id="file-employment">Employment</h3></header>
+                        <dl class="fact-grid" id="file-employment-facts"></dl>
+                      </section>
+                      <section class="app-panel">
+                        <header class="panel-head"><h3 id="file-personal">Personal and contact</h3></header>
+                        <dl class="fact-grid" id="file-personal-facts"></dl>
+                      </section>
+                      <section class="app-panel">
+                        <header class="panel-head"><h3 id="file-official">Official and statutory</h3></header>
+                        <div class="fact-blocks" id="file-official-blocks"></div>
+                      </section>
+                      <section class="app-panel">
+                        <header class="panel-head"><h3 id="file-shift">Shift</h3></header>
+                        <dl class="fact-grid" id="file-shift-facts"></dl>
+                      </section>
+                      <section class="app-panel">
+                        <header class="panel-head"><h3>Family, education and experience</h3></header>
+                        <div class="mini-lists" id="file-mini"></div>
+                      </section>
+                    </div>
+
+                    <div id="file-reporting" role="region" aria-label="Reporting" hidden>
+                      <section class="app-panel">
+                        <header class="panel-head"><h3>Upward chain</h3><p>Nearest manager first.</p><button class="link-btn" type="button" data-demo-jump="org">Org chart</button></header>
+                        <ol class="chain-list" id="file-chain"></ol>
+                      </section>
+                      <section class="app-panel">
+                        <header class="panel-head"><h3>Direct reports</h3><p id="file-reports-count"></p><button class="link-btn" type="button" data-toast="The full product opens the assign-subordinates dialog.">Assign sub-ordinates</button></header>
+                        <ul class="report-list" id="file-reports"></ul>
+                      </section>
+                    </div>
+                  </div>
+
+                  <aside class="file-aside">
+                    <section class="app-panel">
+                      <header class="panel-head"><h3>Record</h3></header>
+                      <dl class="record-list" id="file-record"></dl>
+                    </section>
+                    <section class="app-panel">
+                      <header class="panel-head"><h3>In this file</h3></header>
+                      <ul class="jump-list">
+                        <li><button type="button" data-scroll-to="file-employment">Employment</button></li>
+                        <li><button type="button" data-scroll-to="file-personal">Personal and contact</button></li>
+                        <li><button type="button" data-scroll-to="file-official">Official and statutory</button></li>
+                        <li><button type="button" data-scroll-to="file-shift">Shift</button></li>
+                        <li><button type="button" data-demo-jump="salary">Salary assignment</button></li>
+                        <li><button type="button" data-demo-jump="payslip">Payslips</button></li>
+                        <li><button type="button" data-demo-jump="leave">Leave balances</button></li>
+                        <li><button type="button" data-demo-jump="org">Org chart</button></li>
+                      </ul>
+                    </section>
+                  </aside>
+                </div>
+              </div>
+            </section>
+
+            <!-- Org chart -->
+            <section class="app-screen" data-screen="org" hidden aria-labelledby="screen-org-title">
+              <div class="app-page">
+                <header class="app-masthead">
+                  <div>
+                    <h2 id="screen-org-title" tabindex="-1">Org chart</h2>
+                    <p>The reporting tree, read from the manager field on every employee file.</p>
+                  </div>
+                  <div class="app-actions">
+                    <button class="app-btn app-btn-outline" type="button" id="org-expand">Expand all</button>
+                    <button class="app-btn app-btn-outline" type="button" id="org-collapse">Collapse all</button>
+                  </div>
+                </header>
+
+                <div class="app-sheet">
+                  <div class="sheet-toolbar">
+                    <div class="search-field">
+                      <svg class="icon icon--sm" aria-hidden="true"><use href="#i-search"/></svg>
+                      <input id="org-search" type="search" placeholder="Search by name, employee code or designation" aria-label="Search the org chart">
+                    </div>
+                    <span class="toolbar-summary" id="org-summary">12 people, 7 direct lines</span>
+                  </div>
+                  <div class="org-canvas">
+                    <ul class="org-tree" id="org-tree"></ul>
+                  </div>
+                  <div class="empty-state" id="org-empty" hidden>
+                    <svg class="icon icon--lg" aria-hidden="true"><use href="#i-info"/></svg>
+                    <h3>No one matches that search</h3>
+                    <p>Try a name, employee code or designation, or clear the search to restore the tree.</p>
+                    <button class="app-btn app-btn-outline" type="button" id="org-clear">Clear search</button>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <!-- Leave -->
+            <section class="app-screen" data-screen="leave" hidden aria-labelledby="screen-leave-title">
+              <div class="app-page">
+                <header class="app-masthead">
+                  <div>
+                    <h2 id="screen-leave-title" tabindex="-1">Leave</h2>
+                    <p>The leave year, the days people are away, and the requests waiting for a decision.</p>
+                  </div>
+                  <div class="app-actions">
+                    <button class="app-btn app-btn-flat" type="button" data-toast="The full product opens the leave request form.">Add request</button>
+                  </div>
+                </header>
+
+                <section class="year-band" aria-label="The 2026 leave year">
+                  <div class="year-head">
+                    <strong>2026</strong>
+                    <p><span class="swatch swatch-leave"></span>138 days away <span class="swatch swatch-unmarked"></span>6 holidays</p>
+                  </div>
+                  <div class="year-months" id="leave-months"></div>
+                </section>
+
+                <div class="segmented" role="group" aria-label="Leave view">
+                  <button class="app-tab is-active" type="button" data-leave-tab="overview" aria-pressed="true">Overview</button>
+                  <button class="app-tab" type="button" data-leave-tab="requests" aria-pressed="false">Requests</button>
+                </div>
+
+                <div id="leave-overview">
+                  <div class="app-grid">
+                    <section class="app-panel span-7">
+                      <header class="panel-head"><h3>Waiting for a decision</h3><p>Requests that need an approver.</p></header>
+                      <div class="pending-card">
+                        <p class="pending-figure"><strong>4</strong><span>pending requests</span></p>
+                        <p class="pending-note">38 approved this year. Approve or reject from the requests tab.</p>
+                        <button class="app-btn app-btn-flat" type="button" data-leave-tab="requests">Review requests</button>
+                      </div>
+                    </section>
+                    <section class="app-panel span-5">
+                      <header class="panel-head"><h3>Next holidays</h3><button class="link-btn" type="button" data-toast="The full product opens the holiday register.">All holidays</button></header>
+                      <div id="leave-holidays"></div>
+                    </section>
+                    <section class="app-panel span-12">
+                      <header class="panel-head"><h3>Balances for one person</h3><p>Kavitha Murugesan, HR Executive.</p></header>
+                      <div id="leave-balances"></div>
+                    </section>
+                  </div>
+                </div>
+
+                <div id="leave-requests" hidden>
+                  <div class="app-sheet">
+                    <div class="sheet-toolbar">
+                      <div class="search-field">
+                        <svg class="icon icon--sm" aria-hidden="true"><use href="#i-search"/></svg>
+                        <input type="search" placeholder="Search by employee first name" aria-label="Search leave requests" id="leave-search">
+                      </div>
+                      <span class="toolbar-summary" id="leave-count">6 requests</span>
+                    </div>
+                    <div class="table-scroll">
+                      <table class="app-table leave-table">
+                        <caption class="visually-hidden">Leave requests</caption>
+                        <thead><tr><th scope="col">Code</th><th scope="col">Employee</th><th scope="col">Leave type</th><th scope="col">Applied</th><th scope="col">Dates requested</th><th scope="col" class="num">Days</th><th scope="col">Status</th><th scope="col">Applied by</th><th scope="col">Action</th></tr></thead>
+                        <tbody id="leave-rows"></tbody>
+                      </table>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <!-- Attendance -->
+            <section class="app-screen" data-screen="attendance" hidden aria-labelledby="screen-attendance-title">
+              <div class="app-page">
+                <header class="app-masthead">
+                  <div>
+                    <h2 id="screen-attendance-title" tabindex="-1">Attendance</h2>
+                    <p>Turn raw punches into a register you can read, month by month.</p>
+                  </div>
+                  <div class="app-actions">
+                    <button class="app-btn app-btn-flat" type="button" data-toast="Processing reads the period's punches and builds the register.">Process period</button>
+                  </div>
+                </header>
+
+                <section class="week-sheet" aria-label="This week">
+                  <div class="week-intro">
+                    <h3>This week</h3>
+                    <p>7–13 December 2026</p>
+                  </div>
+                  <div class="week-strip" id="att-week"></div>
+                </section>
+
+                <section class="run-order" aria-label="The attendance run order">
+                  <div class="run-step">
+                    <span class="run-no">01</span>
+                    <div>
+                      <h3>Review the punches</h3>
+                      <p>Device and manual check-ins for the period.</p>
+                      <button class="link-btn" type="button" data-toast="The full product opens the check-in and check-out register.">Open check in / out</button>
+                    </div>
+                  </div>
+                  <div class="run-step">
+                    <span class="run-no">02</span>
+                    <div>
+                      <h3>Process the period</h3>
+                      <p>Build attendance from punches, shifts and holidays.</p>
+                      <button class="link-btn" type="button" data-toast="The full product opens the process attendance screen.">Process attendance</button>
+                    </div>
+                  </div>
+                  <div class="run-step">
+                    <span class="run-no">03</span>
+                    <div>
+                      <h3>Read the register</h3>
+                      <p>The timesheet below is the processed result.</p>
+                      <button class="link-btn" type="button" data-scroll-to="att-register">View register</button>
+                    </div>
+                  </div>
+                </section>
+
+                <div class="app-sheet" id="att-register">
+                  <div class="sheet-toolbar">
+                    <div>
+                      <h3 class="toolbar-title">Attendance register</h3>
+                      <p class="toolbar-sub">4–10 December 2026</p>
+                    </div>
+                    <span class="toolbar-summary" id="att-figures">6 people · 42 marks · 7 days</span>
+                    <button class="app-btn app-btn-outline" type="button" data-toast="Print opens the attendance register in a print-ready layout.">
+                      <svg class="icon icon--sm" aria-hidden="true"><use href="#i-printer"/></svg>Print register
+                    </button>
+                  </div>
+                  <div class="table-scroll">
+                    <table class="app-table timesheet">
+                      <caption class="visually-hidden">Attendance timesheet, 4 to 10 December 2026</caption>
+                      <thead id="att-head"></thead>
+                      <tbody id="att-rows"></tbody>
+                    </table>
+                  </div>
+                  <div class="att-detail" id="att-detail"></div>
+                  <div class="att-legend">
+                    <span><i class="mk mk-x">X</i>Present</span>
+                    <span><i class="mk mk-a">A</i>Absent</span>
+                    <span><i class="mk mk-e">–</i>Not processed</span>
+                    <span class="att-totals" id="att-totals"></span>
+                  </div>
+                  <p class="panel-foot">Today is incomplete until the day's punches are processed. Sunday is a weekly off.</p>
+                </div>
+              </div>
+            </section>
+
+            <!-- Salary -->
+            <section class="app-screen" data-screen="salary" hidden aria-labelledby="screen-salary-title">
+              <div class="app-page">
+                <header class="app-masthead">
+                  <div>
+                    <h2 id="screen-salary-title" tabindex="-1">Salary</h2>
+                    <p>Define what pay is made of, then group it into structures you can apply.</p>
+                  </div>
+                  <div class="app-actions">
+                    <button class="app-btn app-btn-outline" type="button" data-toast="The full product opens the salary type form.">Add salary type</button>
+                    <button class="app-btn app-btn-flat" type="button" data-toast="The full product opens the slab editor.">New slab</button>
+                  </div>
+                </header>
+
+                <section class="structure-band" aria-label="The pay structure">
+                  <div class="structure-head">
+                    <div>
+                      <h3>The pay structure</h3>
+                      <p>Every component in every slab, counted by the direction it moves pay.</p>
+                    </div>
+                    <p class="structure-figures"><strong>5</strong> slabs <strong>10</strong> components</p>
+                  </div>
+                  <div class="composition" id="salary-composition" role="img" aria-label="Six earning components, three deduction components and one employer contribution"></div>
+                  <div class="structure-legend" id="salary-legend"></div>
+                  <p class="day-foot">Shares count components, not amounts.</p>
+                </section>
+
+                <div class="app-grid">
+                  <section class="app-panel span-7">
+                    <header class="panel-head"><h3>Structures</h3><p>One action, one slab, one set of components.</p></header>
+                    <div id="salary-structures"></div>
+                    <button class="link-btn" type="button" data-toast="The full product opens the slab register.">All slabs</button>
+                  </section>
+                  <section class="app-panel span-5">
+                    <header class="panel-head"><h3>The build order</h3><p>Three steps from a component to a structure.</p></header>
+                    <ol class="build-order">
+                      <li><span class="run-no">01</span><div><h4>Name the action</h4><p>2026 Annual Revision.</p></div></li>
+                      <li><span class="run-no">02</span><div><h4>Define the components</h4><p>10 salary types, 7 fixed and 3 variable.</p></div></li>
+                      <li><span class="run-no">03</span><div><h4>Compose the slab</h4><p>5 structures across staff and worker grades.</p></div></li>
+                    </ol>
+                  </section>
+                </div>
+              </div>
+            </section>
+
+            <!-- Payroll -->
+            <section class="app-screen" data-screen="payroll" hidden aria-labelledby="screen-payroll-title">
+              <div class="app-page">
+                <header class="app-masthead">
+                  <div>
+                    <h2 id="screen-payroll-title" tabindex="-1">Payroll</h2>
+                    <p>Run payroll in order: draft, processed, approved, locked, paid and closed.</p>
+                  </div>
+                  <div class="app-actions">
+                    <button class="app-btn app-btn-outline" type="button" data-toast="Refresh reads the latest run state.">
+                      <svg class="icon icon--sm" aria-hidden="true"><use href="#i-refresh"/></svg>Refresh
+                    </button>
+                    <button class="app-btn app-btn-flat" type="button" data-toast="The full product opens a new payroll run for the selected period.">
+                      <svg class="icon icon--sm" aria-hidden="true"><use href="#i-plus"/></svg>New payroll run
+                    </button>
+                  </div>
+                </header>
+
+                <ol class="lifecycle" id="payroll-lifecycle" aria-label="Payroll lifecycle"></ol>
+
+                <div class="app-sheet">
+                  <div class="sheet-toolbar">
+                    <div class="status-switch" role="group" aria-label="Filter runs by status">
+                      <button type="button" class="is-active" data-payroll-filter="all">All <span>5</span></button>
+                      <button type="button" data-payroll-filter="Draft">Draft <span>1</span></button>
+                      <button type="button" data-payroll-filter="Locked">Locked <span>1</span></button>
+                      <button type="button" data-payroll-filter="Paid">Paid <span>1</span></button>
+                      <button type="button" data-payroll-filter="Closed">Closed <span>2</span></button>
+                    </div>
+                  </div>
+                  <div class="table-scroll">
+                    <table class="app-table payroll-table">
+                      <caption class="visually-hidden">Payroll runs</caption>
+                      <thead><tr><th scope="col">Pay period</th><th scope="col">Establishment</th><th scope="col">Run type</th><th scope="col" class="num">Payslips</th><th scope="col" class="num">Net pay</th><th scope="col">Payroll</th><th scope="col">Status</th><th scope="col">Action</th></tr></thead>
+                      <tbody id="payroll-rows"></tbody>
+                    </table>
+                  </div>
+                </div>
+
+                <section class="app-panel statutory-panel">
+                  <header class="panel-head"><h3>Statutory files</h3><p>Prepared from the November run and the filing calendar.</p></header>
+                  <div id="statutory-files"></div>
+                </section>
+              </div>
+            </section>
+
+            <!-- Payslip -->
+            <section class="app-screen" data-screen="payslip" hidden aria-labelledby="screen-payslip-title">
+              <div class="app-page payslip-page">
+                <header class="app-masthead">
+                  <div>
+                    <h2 id="screen-payslip-title" tabindex="-1">Payslip</h2>
+                    <p>Read the document the November run produced.</p>
+                  </div>
+                  <div class="app-actions">
+                    <button class="app-btn app-btn-outline" type="button" data-demo-jump="payroll">Back to payroll</button>
+                    <button class="app-btn app-btn-flat" type="button" data-toast="Print opens a print-ready payslip in the full product.">
+                      <svg class="icon icon--sm" aria-hidden="true"><use href="#i-printer"/></svg>Print document
+                    </button>
+                  </div>
+                </header>
+
+                <div class="payslip-desk">
+                  <p class="scroll-hint">Scroll to read the payslip.</p>
+                  <article class="payslip-sheet" aria-label="Payslip for Arun Kumar Murugesan, November 2026">
+                    <header class="ps-head">
+                      <h3>Kovai Textiles Pvt Ltd</h3>
+                      <p>14/3 Sirumugai Road, Mettupalayam, Coimbatore, Tamil Nadu - 641301</p>
+                      <p>Establishment MET-01 · PF KN/CBE/0000000 · ESI 00000000000000</p>
+                    </header>
+                    <div class="ps-title">
+                      <div>
+                        <h4>Payslip</h4>
+                        <p id="ps-employee">Arun Kumar Murugesan · IRD26-0001</p>
+                      </div>
+                      <div class="ps-period">
+                        <span>Pay period</span>
+                        <strong id="ps-period">1–30 November 2026</strong>
+                      </div>
+                    </div>
+                    <dl class="ps-facts" id="ps-facts"></dl>
+                    <table class="ps-table">
+                      <caption class="visually-hidden">Earnings and deductions</caption>
+                      <thead><tr><th scope="col">Earnings</th><th scope="col" class="num">Amount</th><th scope="col">Deductions</th><th scope="col" class="num">Amount</th></tr></thead>
+                      <tbody id="ps-lines"></tbody>
+                      <tfoot><tr><th scope="row">Gross earnings</th><td class="num" id="ps-gross">₹75,500</td><th scope="row">Gross deductions</th><td class="num" id="ps-deductions">₹8,648</td></tr></tfoot>
+                    </table>
+                    <div class="ps-net"><span>Net pay</span><strong id="ps-net">₹66,852</strong></div>
+                    <p class="ps-employer" id="ps-employer">Employer contributions: PF ₹5,940, EDLI ₹125, EPF admin ₹125.</p>
+                    <footer class="ps-foot"><span>System generated payslip</span><span id="ps-number">KT/2026-27/000186</span></footer>
+                  </article>
+                </div>
+              </div>
+            </section>
+
+            <!-- Candidates -->
+            <section class="app-screen" data-screen="candidates" hidden aria-labelledby="screen-candidates-title">
+              <div class="app-page">
+                <header class="app-masthead">
+                  <div>
+                    <h2 id="screen-candidates-title" tabindex="-1">Candidates</h2>
+                    <p>Every applicant, from the first interview to the hiring decision.</p>
+                  </div>
+                  <div class="app-actions">
+                    <button class="app-btn app-btn-flat" type="button" data-toast="The full product opens the candidate form.">
+                      <svg class="icon icon--sm" aria-hidden="true"><use href="#i-plus"/></svg>Add candidate
+                    </button>
+                  </div>
+                </header>
+
+                <p class="record-line"><strong id="cand-total">24</strong><span>candidates on file</span></p>
+
+                <div class="app-sheet">
+                  <div class="sheet-toolbar">
+                    <div class="search-field">
+                      <svg class="icon icon--sm" aria-hidden="true"><use href="#i-search"/></svg>
+                      <input id="cand-search" type="search" placeholder="Search by name or candidate code" aria-label="Search candidates">
+                    </div>
+                    <div class="status-switch" role="group" aria-label="Interview date">
+                      <button type="button" class="is-active" data-cand-scope="all">All <span>24</span></button>
+                      <button type="button" data-cand-scope="today">Today <span>2</span></button>
+                      <button type="button" data-cand-scope="week">This week <span>6</span></button>
+                      <button type="button" data-cand-scope="month">This month <span>14</span></button>
+                    </div>
+                  </div>
+                  <div class="table-scroll">
+                    <table class="app-table candidate-table">
+                      <caption class="visually-hidden">Candidates and their interview stage</caption>
+                      <thead><tr><th scope="col">Candidate</th><th scope="col">Interview</th><th scope="col">Role applied for</th><th scope="col">Experience</th><th scope="col">Stage</th><th scope="col">Action</th></tr></thead>
+                      <tbody id="cand-rows"></tbody>
+                    </table>
+                  </div>
+                  <div class="empty-state" id="cand-empty" hidden>
+                    <svg class="icon icon--lg" aria-hidden="true"><use href="#i-info"/></svg>
+                    <h3>No one matches this view</h3>
+                    <p>Choose another date scope or clear the search.</p>
+                    <button class="app-btn app-btn-outline" type="button" id="cand-clear">Clear search</button>
+                  </div>
+                  <p class="sheet-footnote" id="cand-footnote">Showing 6 of 24 candidates in this preview.</p>
+                </div>
+
+                <div class="app-grid">
+                  <section class="app-panel span-6">
+                    <header class="panel-head"><h3>This week</h3><p>Upcoming interviews.</p></header>
+                    <div id="cand-week"></div>
+                  </section>
+                  <section class="app-panel span-6">
+                    <header class="panel-head"><h3>Rounds</h3><p>Interviews by stage.</p></header>
+                    <div id="cand-rounds"></div>
+                  </section>
+                </div>
+              </div>
+            </section>
+
+            <!-- Reusable gate screen -->
+            <section class="app-screen" data-screen="gate" hidden aria-labelledby="gate-title">
+              <div class="app-page gate-page">
+                <p class="gate-eyebrow">Part of the full product</p>
+                <h2 id="gate-title" tabindex="-1">Document vault</h2>
+                <p class="gate-lede" id="gate-lede"></p>
+                <ul class="gate-features" id="gate-features"></ul>
+                <p class="gate-note">This interactive preview covers ten flagship screens. This screen is described here so the product map stays complete.</p>
+                <div class="app-actions">
+                  <button class="app-btn app-btn-flat" type="button" id="gate-primary">Open the employee file</button>
+                  <button class="app-btn app-btn-outline" type="button" data-demo-jump="dashboard">Back to the dashboard</button>
+                  <a class="link-btn" href="#modules">See the module index</a>
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+      </div>
+
+      <div class="wrap preview-note">
+        <p>Sample data. Kovai Textiles Pvt Ltd is fictional, and no changes are saved.</p>
+        <p>Ten flagship screens are built. Open any other module to see what the full product covers.</p>
+      </div>
+      <p id="demo-live" class="visually-hidden" aria-live="polite"></p>
+    </section>
+
+    <section class="final-cta" id="start">
+      <div class="wrap final-grid">
+        <div>
+          <h2 data-reveal>See the month close, line by line.</h2>
+          <p class="cover-lede" data-reveal>Start at the dashboard, open a person, follow the punches into payroll, and read the payslip the run produced.</p>
+          <a class="btn btn-cover" href="#preview" data-demo-jump="dashboard">Open the product preview</a>
+        </div>
+        <p class="final-mark" aria-hidden="true">OnOff<span>.</span>Software</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <a class="wordmark wordmark--cover" href="#top">OnOff<span class="wordmark-dot">.</span>Software</a>
+        <p>The register behind every payslip.</p>
+        <p class="footer-note">Built for Indian payroll: PF, ESI, PT and LWF.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer, product">
+        <h3>Product</h3>
+        <a href="#product">Overview</a>
+        <a href="#modules">Modules</a>
+        <a href="#preview">Preview</a>
+      </nav>
+      <nav class="footer-nav" aria-label="Footer, preview screens">
+        <h3>Preview</h3>
+        <a href="#preview" data-demo-jump="dashboard">Dashboard</a>
+        <a href="#preview" data-demo-jump="employees">Employees</a>
+        <a href="#preview" data-demo-jump="payroll">Payroll</a>
+        <a href="#preview" data-demo-jump="payslip">Payslip</a>
+      </nav>
+      <div class="footer-note-block">
+        <h3>Sample data</h3>
+        <p>Kovai Textiles Pvt Ltd and every person in the preview are fictional. Figures are deterministic and for demonstration only.</p>
+      </div>
+    </div>
+    <div class="wrap footer-base">
+      <span>© 2026 OnOff Software</span>
+      <span>Read-only preview. No data is saved.</span>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/data.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
